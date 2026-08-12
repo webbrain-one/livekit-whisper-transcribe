@@ -1,3 +1,5 @@
+
+
 # Description
 This is the sample implementation of the asr websocket python server by using WebRTC livekit Egress. You can transcribe the speech audio file from livekit published audio track microphone per 30 seconds while saving the original audio file and resampled audio file that will be fed into faster_whisper. 
 
@@ -19,7 +21,7 @@ https://user-images.githubusercontent.com/7510974/232441524-4e7fdb81-d4c8-4f61-b
 # Setup  
 0. run the egress by "docker run --rm -e EGRESS_CONFIG_FILE=/out/config.yaml --net=host -v ~/egress-test:/out livekit/egress" after setting config.yaml
 1. Publish your audio track and check the audio track and room id from livekit console log
-2. update the request.json accoring to the result
+2. update the request.json according to the result
 3. run "livekit-cli start-track-egress --api-key your-livekit-api-key --api-secret your-livekit-secret-key --request request.json" after starting "asr-server.py"
 4. you can see the transcription from the terminal and check the original and resampled audio file to detect the audio issues 
 
